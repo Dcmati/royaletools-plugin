@@ -41,6 +41,22 @@
       "interaction": "page-reading"
     },
     {
+      "title": "AI Plugins",
+      "href": "/ai-plugins",
+      "section": "Pages",
+      "description": "Add the RoyaleTools plugin to ChatGPT or Claude.",
+      "keywords": [
+        "ai",
+        "plugin",
+        "plugins",
+        "chatgpt",
+        "claude",
+        "gpt"
+      ],
+      "workflow": "clash-royale-learn-and-practice",
+      "interaction": "page-reading"
+    },
+    {
       "title": "Clash Royale Guides",
       "href": "/blog",
       "section": "Guides",
@@ -70,6 +86,44 @@
         "See observed card usage and common deck partners"
       ],
       "workflow": "clash-royale-competitive-data",
+      "interaction": "website-results"
+    },
+    {
+      "title": "All Cards",
+      "href": "/cards",
+      "section": "Cards",
+      "description": "Every Clash Royale card, Evolution and Hero with its stats and hidden stats.",
+      "keywords": [
+        "cards",
+        "all cards",
+        "card list",
+        "card stats",
+        "stats",
+        "hitpoints",
+        "damage",
+        "evolution",
+        "hero",
+        "tower troops"
+      ],
+      "workflow": "clash-royale-learn-and-practice",
+      "interaction": "website-results"
+    },
+    {
+      "title": "Compare Card Stats",
+      "href": "/cards/compare",
+      "section": "Cards",
+      "description": "Compare 2 to 4 cards, Evolutions or Heroes side by side, with their card-screen and hidden stats.",
+      "keywords": [
+        "compare cards",
+        "card comparison",
+        "side by side",
+        "vs",
+        "versus",
+        "evolution vs card",
+        "hero vs card",
+        "tower troops"
+      ],
+      "workflow": "clash-royale-learn-and-practice",
       "interaction": "website-results"
     },
     {
@@ -125,7 +179,7 @@
       "title": "Balance Changes",
       "href": "/community/balance-changes",
       "section": "Community",
-      "description": "",
+      "description": "Read nerfs, buffs, and reworks, then vote.",
       "keywords": [
         "Read the latest Clash Royale balance changes and vote on them"
       ],
@@ -145,7 +199,7 @@
       "title": "Balance Planner",
       "href": "/community/balance-planner",
       "section": "Community",
-      "description": "",
+      "description": "Propose your own buffs and nerfs.",
       "keywords": [
         "Propose your own Clash Royale buffs and nerfs"
       ],
@@ -153,10 +207,21 @@
       "interaction": "personal-editor"
     },
     {
+      "title": "Balance Proposals",
+      "href": "/community/balance-proposals",
+      "section": "Community",
+      "description": "Vote on players' balance ideas.",
+      "keywords": [
+        "Vote on Clash Royale balance proposals players published"
+      ],
+      "workflow": "clash-royale-community",
+      "interaction": "website-results"
+    },
+    {
       "title": "Card Bracket",
       "href": "/community/card-bracket",
       "section": "Community",
-      "description": "",
+      "description": "Pick winners and crown a champion.",
       "keywords": [
         "Create a Clash Royale card tournament bracket"
       ],
@@ -167,7 +232,7 @@
       "title": "Card Toxicity",
       "href": "/community/card-toxicity",
       "section": "Community",
-      "description": "",
+      "description": "Vote on this week's most toxic cards.",
       "keywords": [
         "Vote on weekly Clash Royale card toxicity"
       ],
@@ -178,7 +243,7 @@
       "title": "Tier List",
       "href": "/community/tier-list",
       "section": "Community",
-      "description": "",
+      "description": "Rank cards your way, then share the list.",
       "keywords": [
         "Build a Clash Royale card tier list"
       ],
@@ -213,6 +278,17 @@
         "pro players"
       ],
       "workflow": "clash-royale-creators",
+      "interaction": "website-results"
+    },
+    {
+      "title": "Crown Series Decks",
+      "href": "/crown-series-decks",
+      "section": "Tools",
+      "description": "Build 3 or 4 Duel Decks that fit your league's level cap.",
+      "keywords": [
+        "Build Crown Series Duel Decks for your league's level cap"
+      ],
+      "workflow": "clash-royale-decks",
       "interaction": "website-results"
     },
     {
@@ -268,40 +344,6 @@
       ],
       "workflow": "clash-royale-learn-and-practice",
       "interaction": "page-reading"
-    },
-    {
-      "title": "Giveaways",
-      "href": "/giveaways?from=plugin",
-      "section": "Community",
-      "description": "Join giveaways, solve quick puzzles and earn free game rewards.",
-      "keywords": [
-        "giveaway",
-        "free rewards",
-        "reward links",
-        "emotes",
-        "prizes",
-        "puzzles"
-      ],
-      "workflow": "clash-royale-community",
-      "interaction": "cross-site-handoff"
-    },
-    {
-      "title": "Head-to-Head Tracker",
-      "href": "/head-to-head",
-      "section": "Community",
-      "description": "Compare observed records among current top-100 Ranked players.",
-      "keywords": [],
-      "workflow": "clash-royale-competitive-data",
-      "interaction": "website-results"
-    },
-    {
-      "title": "Head-to-Head Player Comparison",
-      "href": "/head-to-head/compare",
-      "section": "Community",
-      "description": "Compare displayed observations between two sampled top players.",
-      "keywords": [],
-      "workflow": "clash-royale-competitive-data",
-      "interaction": "website-results"
     },
     {
       "title": "Leaderboards",
@@ -525,6 +567,30 @@
       "interaction": "user-play"
     },
     {
+      "title": "Sound Bite",
+      "href": "/minigames/sound-bite",
+      "section": "Minigames",
+      "description": "Name the card from its battle sounds. Each miss plays a new sound.",
+      "keywords": [
+        "minigame",
+        "Name the Clash Royale card from the sounds it makes in battle."
+      ],
+      "workflow": "clash-royale-learn-and-practice",
+      "interaction": "user-play"
+    },
+    {
+      "title": "Sound Mimic",
+      "href": "/minigames/sound-mimic",
+      "section": "Minigames",
+      "description": "Copy a voice line or emote with your mic and get a score out of 100.",
+      "keywords": [
+        "minigame",
+        "Imitate Clash Royale voice lines and emotes with your microphone."
+      ],
+      "workflow": "clash-royale-learn-and-practice",
+      "interaction": "user-play"
+    },
+    {
       "title": "Stat Showdown",
       "href": "/minigames/stat-showdown",
       "section": "Minigames",
@@ -555,6 +621,15 @@
       "description": "Use real user input or a link discovered on the current website.",
       "keywords": [],
       "workflow": "clash-royale-players-and-clans",
+      "interaction": "website-results"
+    },
+    {
+      "title": "Player Crown Series Deck Builder",
+      "href": "/player/{tag}/crown-series-decks",
+      "section": "Dynamic page",
+      "description": "Use real user input or a link discovered on the current website.",
+      "keywords": [],
+      "workflow": "clash-royale-decks",
       "interaction": "website-results"
     },
     {
@@ -594,12 +669,12 @@
       "interaction": "page-reading"
     },
     {
-      "title": "Progression Resource Calculator",
+      "title": "Progression Calculator",
       "href": "/progression",
       "section": "Tools",
       "description": "Track gold, Gems, missing cards, Evolutions, and Heroes.",
       "keywords": [
-        "Progression resources Resource Calculator"
+        "Progression Calculator for upgrade resources"
       ],
       "workflow": "clash-royale-progression",
       "interaction": "website-results"
@@ -626,7 +701,7 @@
       "title": "Cycle Tracker",
       "href": "/puzzles/cycle-tracking",
       "section": "Puzzles",
-      "description": "Watch an opponent's full cycle, identify the four cards in hand, and mark Evo readiness.",
+      "description": "Watch an opponent's full cycle, identify the four cards in hand, and mark EVO readiness.",
       "keywords": [
         "puzzle",
         "Track one legal eight-card deck, reconstruct the opponent's current hand, and identify Evo readiness."
@@ -662,10 +737,22 @@
       "title": "Log Reaction",
       "href": "/puzzles/log-reaction",
       "section": "Puzzles",
-      "description": "Defend Dart Goblin and test your reaction speed.",
+      "description": "Drop The Log on Dart Goblin as fast as you can.",
       "keywords": [
         "puzzle",
         "React to Dart Goblin at the bridge before the Princess Tower takes damage."
+      ],
+      "workflow": "clash-royale-learn-and-practice",
+      "interaction": "user-play"
+    },
+    {
+      "title": "Mystery Push",
+      "href": "/puzzles/mystery-push",
+      "section": "Puzzles",
+      "description": "A hidden card pushes a Princess Tower. Name it from the tower's shots and damage.",
+      "keywords": [
+        "puzzle",
+        "Read a push you cannot see: arrival time, tower shots, hit size and hit speed."
       ],
       "workflow": "clash-royale-learn-and-practice",
       "interaction": "user-play"

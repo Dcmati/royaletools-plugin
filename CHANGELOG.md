@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.1.5
+
+The skills and route catalog now match RoyaleTools as of November 14, 2026.
+
+- Head-to-Head Tracker is no longer offered. RoyaleTools stashed the tool, so its pages now lead to Leaderboards. The competitive-data skill says there is no head-to-head comparison at the moment and offers player profiles or Leaderboards instead.
+- Giveaways is no longer offered while it is paused on the website.
+- The decks skill covers the Crown Series Deck Builder, `/crown-series-decks`: a Duel Deck of three or four decks that share no card, fitted to a league's card level cap.
+- The decks skill knows that a card of a suggested deck can be changed in Top Deck Finder, the War Deck Builder and the Crown Series Deck Builder, that War and Crown Series sets offer Swap deck, Change all decks and Save set, and that Deck Finder by Cards has a Without choice for cards no result may use.
+- The learn-and-practice skill covers card pages, `/cards/{card-name}`, and Compare Card Stats, `/cards/compare`, with level 11 stats. It also suggests the Mystery Push puzzle and the Sound Bite and Sound Mimic minigames, and points to `/ai-plugins` for install steps.
+- The community skill covers Balance Proposals, `/community/balance-proposals`, a public board of published Balance Planner plans. Voting and publishing stay with the user. Balance Planner keeps up to three plans in a browser.
+- The progression skill covers Saved Decks folders, search, and saved War and Crown Series sets.
+- The competitive-data skill covers Card Usage movers.
+- The route catalog lists 74 destinations, up from 68.
+
 ## 0.1.4
 
 Version bump only, with no skill changes. It lets the Claude plugin directory check the plugin again under its current rules.

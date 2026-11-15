@@ -1,6 +1,6 @@
 ---
 name: clash-royale-competitive-data
-description: Research Clash Royale meta decks, observed card usage, current or archived leaderboards, country leaders, and top-player Head-to-Head comparisons on RoyaleTools. Use when the question needs competitive evidence or ranking context.
+description: Research Clash Royale meta decks, observed card usage, current or archived leaderboards, and country leaders on RoyaleTools. Use when the question needs competitive evidence or ranking context.
 ---
 
 # Competitive data
@@ -15,13 +15,12 @@ Read [the website contract](../royaletools-navigator/references/website.md).
 | Who leads a mode or country? | `/leaderboards`; choose the current offered board and country |
 | Who is first in each supported country? | `/leaderboards?view=countries` |
 | What were earlier standings? | `/leaderboards?view=past`; select an available saved season |
-| How have two sampled top players performed against each other? | `/head-to-head/compare`; use the displayed comparison/search controls |
 
 Meta Decks supports `time=week` or `month`, `view=all` or `map`, and current mode keys. Do not reuse old category filters that the page no longer offers. Leaderboard links can preserve `view`, `board`, and `country`; use values supplied by the live selectors, not guessed board IDs.
 
-Read card forms separately. Base, Evolution, and Hero rows can differ. A displayed 0% means the form was absent from that sample, not absent from the whole game. Usage/battle share is not win rate. A Meta map tile is one representative observed deck per classified archetype, not all variants of that archetype.
+Read card forms separately. Base, Evolution, and Hero rows can differ. Card Usage movers compare the page's week with the week before; report them as changes in observed usage, and say so when the page shows that a young week falls back to the last full week. A displayed 0% means the form was absent from that sample, not absent from the whole game. Usage/battle share is not win rate. A Meta map tile is one representative observed deck per classified archetype, not all variants of that archetype.
 
-For Head-to-Head, report only displayed observations and the publication cutoff. Collection can miss matches outside the sampled players' recent battlelogs. A missing match or record does not prove two players never played. If the page requests a refresh because the publication changed, refresh once and read the current result.
+RoyaleTools has no head-to-head comparison of two players at the moment. Do not open `/head-to-head` or invent a record; offer each player's public profile or Leaderboards instead.
 
 Use the visible timestamps and coverage. Country leaders, global boards, archived seasons, and community game rankings have different sources. Do not confuse RoyaleTools game scores with official Clash Royale rankings. Read voting totals when relevant, but do not cast votes to influence the answer.
 
