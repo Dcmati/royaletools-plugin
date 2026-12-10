@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.6
+
+Wording changes after the Claude plugin directory's automated policy review refused 0.1.5. No new routes.
+
+- The decks skill's description says when to use it, without claiming it activates when RoyaleTools isn't mentioned.
+- Sound Mimic, the microphone minigame, is no longer suggested and has left the route catalog. Sound Bite stays.
+- The community skill says a Balance Proposals player name is not verified, instead of explaining how a name gets attached.
+- Route catalog descriptions for Balance Changes, Balance Proposals and Card Toxicity describe what the page shows instead of telling the reader to vote. Voting stays the user's own choice.
+- The route catalog no longer names the Giveaways source file, and lists 73 destinations, down from 74.
+
 ## 0.1.5
 
 The skills and route catalog now match RoyaleTools as of November 14, 2026.

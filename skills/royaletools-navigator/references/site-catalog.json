@@ -4,8 +4,7 @@
     "app/site-search-index.ts",
     "app/site-navigation-data.ts",
     "app/minigames/minigame-config.ts",
-    "app/puzzles/puzzle-config.ts",
-    "app/giveaways/giveaways-links.ts"
+    "app/puzzles/puzzle-config.ts"
   ],
   "note": "Navigation coverage, not live results. Discover published guides and current modes on the website. Normal browser visits may trigger the website's existing requests.",
   "entries": [
@@ -179,9 +178,9 @@
       "title": "Balance Changes",
       "href": "/community/balance-changes",
       "section": "Community",
-      "description": "Read nerfs, buffs, and reworks, then vote.",
+      "description": "Read nerfs, buffs, and reworks.",
       "keywords": [
-        "Read the latest Clash Royale balance changes and vote on them"
+        "Read the latest Clash Royale balance changes"
       ],
       "workflow": "clash-royale-community",
       "interaction": "read-and-user-submit"
@@ -210,9 +209,9 @@
       "title": "Balance Proposals",
       "href": "/community/balance-proposals",
       "section": "Community",
-      "description": "Vote on players' balance ideas.",
+      "description": "Read balance ideas players published.",
       "keywords": [
-        "Vote on Clash Royale balance proposals players published"
+        "Read Clash Royale balance proposals players published"
       ],
       "workflow": "clash-royale-community",
       "interaction": "website-results"
@@ -232,9 +231,9 @@
       "title": "Card Toxicity",
       "href": "/community/card-toxicity",
       "section": "Community",
-      "description": "Vote on this week's most toxic cards.",
+      "description": "See which cards players voted most toxic this week.",
       "keywords": [
-        "Vote on weekly Clash Royale card toxicity"
+        "Weekly Clash Royale card toxicity results"
       ],
       "workflow": "clash-royale-community",
       "interaction": "read-and-user-submit"
@@ -574,18 +573,6 @@
       "keywords": [
         "minigame",
         "Name the Clash Royale card from the sounds it makes in battle."
-      ],
-      "workflow": "clash-royale-learn-and-practice",
-      "interaction": "user-play"
-    },
-    {
-      "title": "Sound Mimic",
-      "href": "/minigames/sound-mimic",
-      "section": "Minigames",
-      "description": "Copy a voice line or emote with your mic and get a score out of 100.",
-      "keywords": [
-        "minigame",
-        "Imitate Clash Royale voice lines and emotes with your microphone."
       ],
       "workflow": "clash-royale-learn-and-practice",
       "interaction": "user-play"

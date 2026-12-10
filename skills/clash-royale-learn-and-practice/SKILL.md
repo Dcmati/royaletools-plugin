@@ -24,7 +24,6 @@ Use the [site catalog](../royaletools-navigator/references/site-catalog.json), `
 - Reaction practice: Log Reaction.
 - Reading a push: Mystery Push at `/puzzles/mystery-push`, naming a hidden card from the tower damage it deals.
 - Recognizing cards: the visual, clue, name, or comparison minigames, or Sound Bite, which plays a card's sound.
-- Just for fun with a microphone: Sound Mimic, where the player copies a voice line or emote. Only the user can play it; never ask for or use microphone access on their behalf.
 - Remembering decks or cards: Deck Recall or Flash Memory.
 - Card stats and spell interactions: Stat Showdown, or the Spell Check puzzle at `/puzzles/spell-check`.
 

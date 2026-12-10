@@ -1,6 +1,6 @@
 ---
 name: clash-royale-decks
-description: Use RoyaleTools to find observed Clash Royale decks fitting a player's collection or chosen cards, compare changes to an eight-card deck, and build non-overlapping Clan Wars decks or Crown Series Duel Decks. Activates for deck-selection or deck-improvement requests even without a RoyaleTools mention.
+description: Use RoyaleTools to find observed Clash Royale decks fitting a player's collection or chosen cards, compare changes to an eight-card deck, and build non-overlapping Clan Wars decks or Crown Series Duel Decks. Use when the user asks to find, improve, or build Clash Royale decks.
 ---
 
 # Find and improve decks
