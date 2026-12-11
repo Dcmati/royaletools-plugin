@@ -1,6 +1,6 @@
 ---
 name: clash-royale-creators
-description: Find Clash Royale creators, professional players, public profiles, and Creator Codes in RoyaleTools approved directories. Use for directory lookup or supporting a creator, not for searching all game accounts or contacting people.
+description: Find Clash Royale creators, professional players, public profiles, and Creator Codes in RoyaleTools approved directories. Use for directory lookup, not for searching all game accounts or contacting people.
 ---
 
 # Creators, pros, and codes

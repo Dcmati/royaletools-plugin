@@ -40,22 +40,6 @@
       "interaction": "page-reading"
     },
     {
-      "title": "AI Plugins",
-      "href": "/ai-plugins",
-      "section": "Pages",
-      "description": "Add the RoyaleTools plugin to ChatGPT or Claude.",
-      "keywords": [
-        "ai",
-        "plugin",
-        "plugins",
-        "chatgpt",
-        "claude",
-        "gpt"
-      ],
-      "workflow": "clash-royale-learn-and-practice",
-      "interaction": "page-reading"
-    },
-    {
       "title": "Clash Royale Guides",
       "href": "/blog",
       "section": "Guides",
@@ -91,7 +75,7 @@
       "title": "All Cards",
       "href": "/cards",
       "section": "Cards",
-      "description": "Every Clash Royale card, Evolution and Hero with its stats and hidden stats.",
+      "description": "Every Clash Royale card, Evolution and Hero with its card-screen stats.",
       "keywords": [
         "cards",
         "all cards",
@@ -111,7 +95,7 @@
       "title": "Compare Card Stats",
       "href": "/cards/compare",
       "section": "Cards",
-      "description": "Compare 2 to 4 cards, Evolutions or Heroes side by side, with their card-screen and hidden stats.",
+      "description": "Compare 2 to 4 cards, Evolutions or Heroes side by side, with their card-screen stats.",
       "keywords": [
         "compare cards",
         "card comparison",
@@ -561,18 +545,6 @@
       "keywords": [
         "minigame",
         "Guess hidden Clash Royale cards from pixel clues and card art."
-      ],
-      "workflow": "clash-royale-learn-and-practice",
-      "interaction": "user-play"
-    },
-    {
-      "title": "Sound Bite",
-      "href": "/minigames/sound-bite",
-      "section": "Minigames",
-      "description": "Name the card from its battle sounds. Each miss plays a new sound.",
-      "keywords": [
-        "minigame",
-        "Name the Clash Royale card from the sounds it makes in battle."
       ],
       "workflow": "clash-royale-learn-and-practice",
       "interaction": "user-play"

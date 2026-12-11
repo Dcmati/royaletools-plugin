@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.1.7
+
+More wording changes after the Claude plugin directory's automated policy review refused 0.1.6 without naming a rule. No new routes.
+
+- The learn-and-practice skill describes card pages as showing the in-game card screen's level 11 stats, without advertising hidden values the game leaves out.
+- Sound Bite, which plays card sounds from the game, is no longer suggested and has left the route catalog.
+- The learn-and-practice skill no longer points to `/ai-plugins`, and the route catalog no longer lists it.
+- The learn-and-practice skill says to read how an activity is played on its page, instead of reading the page's instructions.
+- The creators skill's description says it is for directory lookup, without the words about supporting a creator.
+- The route catalog lists 71 destinations, down from 73.
+
 ## 0.1.6
 
 Wording changes after the Claude plugin directory's automated policy review refused 0.1.5. No new routes.
