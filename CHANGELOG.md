@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.8
+
+The plugin no longer contains an image. The Claude plugin directory refused 0.1.5, 0.1.6 and 0.1.7 with "Text changed in a plugin with images": its automated review can't check text changes in a plugin that has images or fonts. The skills and route catalog are the same as 0.1.7.
+
+- `assets/logo.png` is removed, with the `icon` field in `.claude-plugin/plugin.json` and the `logo` field in `.cursor-plugin/plugin.json`. Claude Code never read the icon when loading the plugin, and the directory listing icon is managed on the listing.
+
 ## 0.1.7
 
 More wording changes after the Claude plugin directory's automated policy review refused 0.1.6 without naming a rule. No new routes.

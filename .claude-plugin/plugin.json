@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "royaletools",
   "displayName": "RoyaleTools",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "description": "Use RoyaleTools public website tools to research Clash Royale decks, players, clans, upgrades, rankings, guides, and practice activities. RoyaleTools is an unofficial fan-made service and is not affiliated with or endorsed by Supercell.",
   "author": {
     "name": "Dcmat",
@@ -19,7 +19,6 @@
     "progression",
     "royaletools"
   ],
-  "icon": "./assets/logo.png",
   "supportUrl": "https://www.royaletools.com/faq",
   "privacyPolicyUrl": "https://www.royaletools.com/privacy",
   "termsOfServiceUrl": "https://www.royaletools.com/terms"
