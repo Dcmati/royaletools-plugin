@@ -13,7 +13,7 @@ Browse `/blog` using the topic directory and numbered pages to find a published 
 
 ## Card stats
 
-Each card has a page at `/cards/{card-name}`, such as `/cards/hog-rider`, listed on `/cards`. A card's Evolution and Hero are sections of the same page. Stats are the in-game card screen's values at Tournament Standard level 11; no other levels are listed, and a missing stat is unknown, not zero. To put 2 to 4 cards side by side, use `/cards/compare?cards={card},{card}` with page names (add `-evolution` or `-hero` for those forms). The crown on a row marks that row's best value only: a stat comparison is not a matchup result or a recommendation. Usage on a card page comes from the weekly observed Top 200 Ranked sample and is not a win rate.
+Each card has a page at `/cards/{card-name}`, such as `/cards/hog-rider`, listed on `/cards`. A card's Evolution and Hero are sections of the same page. Stats are the in-game card screen's values at Tournament Standard level 11; no other levels are listed, and a missing stat is unknown, not zero. To put 2 to 4 cards side by side, use `/cards/stats?cards={card},{card}` with page names (add `-evolution` or `-hero` for those forms). The crown on a row marks that row's best value only: a stat comparison is not a matchup result or a recommendation. Usage on a card page comes from the weekly observed Top 200 Ranked sample and is not a win rate.
 
 ## Practice
 

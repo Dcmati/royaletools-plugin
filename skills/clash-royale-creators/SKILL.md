@@ -7,7 +7,7 @@ description: Find Clash Royale creators, professional players, public profiles, 
 
 Read [the website contract](../royaletools-navigator/references/website.md).
 
-Use `/creators`, `/pros`, or `/creator-codes` according to the user's goal. Search using the visible name, tag, or code control and open the exact matching entry. Ask which person the user means if several results remain plausible.
+Use `/creators`, `/creators?show=pros`, or `/creator-codes` according to the user's goal. Search using the visible name, tag, or code control and open the exact matching entry. Ask which person the user means if several results remain plausible.
 
 Directory search covers approved entries, not all Clash Royale players. An absent entry does not prove the person is not a creator or pro. RoyaleTools Creator tiers and PRO labels are site distinctions, not ownership verification or a RoyaleTools login status.
 

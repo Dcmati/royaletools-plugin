@@ -16,7 +16,15 @@
       "keywords": [
         "home",
         "profile",
-        "player tag"
+        "player tag",
+        "buscar jugador",
+        "perfil de jugador",
+        "etiqueta de jugador",
+        "mi perfil",
+        "buscar jogador",
+        "perfil do jogador",
+        "tag do jogador",
+        "meu perfil"
       ],
       "workflow": "clash-royale-players-and-clans",
       "interaction": "website-results"
@@ -26,7 +34,12 @@
       "href": "/about",
       "section": "Pages",
       "description": "Learn what RoyaleTools is and who makes it.",
-      "keywords": [],
+      "keywords": [
+        "acerca de",
+        "que es royaletools",
+        "sobre",
+        "o que e royaletools"
+      ],
       "workflow": "clash-royale-learn-and-practice",
       "interaction": "page-reading"
     },
@@ -40,13 +53,85 @@
       "interaction": "page-reading"
     },
     {
+      "title": "Secret Badges",
+      "href": "/badges",
+      "section": "Guides",
+      "description": "How to unlock every secret badge and the secret emote, with a Player Tag check.",
+      "keywords": [
+        "badges",
+        "secret badge",
+        "chaos badge",
+        "hidden badge",
+        "egg badge",
+        "pancake badge",
+        "secret emote",
+        "how to get",
+        "insignias",
+        "insignias secretas",
+        "como conseguir insignia",
+        "emblemas",
+        "emblemas secretos",
+        "como conseguir emblema"
+      ],
+      "workflow": "clash-royale-learn-and-practice",
+      "interaction": "website-results"
+    },
+    {
+      "title": "Banner Builder",
+      "href": "/banner-builder",
+      "section": "Community",
+      "description": "Try any frame, decoration, and badges.",
+      "keywords": [
+        "Build a Battle Banner from every frame, decoration, and your badges",
+        "battle banner",
+        "banner maker",
+        "banner frames",
+        "banner decorations",
+        "badges",
+        "cosmetics",
+        "creador de estandartes",
+        "estandarte de batalla",
+        "marcos",
+        "decoraciones",
+        "criador de estandartes",
+        "estandarte de batalha",
+        "molduras",
+        "decoracoes"
+      ],
+      "workflow": "clash-royale-progression",
+      "interaction": "website-results"
+    },
+    {
+      "title": "Banner Showcase",
+      "href": "/banner-builder/showcase",
+      "section": "Community",
+      "description": "See players' banners and like the best.",
+      "keywords": [
+        "See Battle Banners players posted and like the best ones",
+        "banner showcase",
+        "showcase",
+        "posted banners",
+        "best banners",
+        "banner likes",
+        "battle banner"
+      ],
+      "workflow": "clash-royale-progression",
+      "interaction": "website-results"
+    },
+    {
       "title": "Clash Royale Guides",
       "href": "/blog",
       "section": "Guides",
       "description": "Read RoyaleTools guides for decks, progression, Clan Wars, and public data.",
       "keywords": [
         "articles",
-        "blog"
+        "blog",
+        "guias",
+        "guias de clash royale",
+        "consejos",
+        "articulos",
+        "dicas",
+        "artigos"
       ],
       "workflow": "clash-royale-learn-and-practice",
       "interaction": "page-reading"
@@ -66,7 +151,14 @@
       "section": "Tools",
       "description": "See which cards top players use most right now.",
       "keywords": [
-        "See observed card usage and common deck partners"
+        "See observed card usage and common deck partners",
+        "uso de cartas",
+        "cartas mas usadas",
+        "porcentaje de uso",
+        "tasa de victorias",
+        "cartas mais usadas",
+        "taxa de uso",
+        "taxa de vitoria"
       ],
       "workflow": "clash-royale-competitive-data",
       "interaction": "website-results"
@@ -86,14 +178,104 @@
         "damage",
         "evolution",
         "hero",
-        "tower troops"
+        "tower troops",
+        "cartas",
+        "todas las cartas",
+        "estadisticas de cartas",
+        "puntos de vida",
+        "daño",
+        "evoluciones",
+        "heroes",
+        "todas as cartas",
+        "estatisticas das cartas",
+        "pontos de vida",
+        "dano",
+        "evolucoes",
+        "herois"
+      ],
+      "workflow": "clash-royale-learn-and-practice",
+      "interaction": "website-results"
+    },
+    {
+      "title": "Spell Calculator",
+      "href": "/cards/does-it-kill",
+      "section": "Cards",
+      "description": "Pick 1 to 4 spells, like Fireball and The Log, and see what they kill at level 11, troop by troop.",
+      "keywords": [
+        "does it kill",
+        "spell combo",
+        "spell combos",
+        "combo calculator",
+        "spell calculator",
+        "spell combination",
+        "two spells",
+        "fireball log",
+        "fireball and log",
+        "zap and log",
+        "double spell",
+        "what does fireball kill",
+        "what does zap kill",
+        "what does log kill",
+        "what does arrows kill",
+        "spell damage",
+        "spell kills",
+        "survives",
+        "interactions",
+        "fireball",
+        "rocket",
+        "lightning",
+        "barbarian barrel",
+        "calculadora de hechizos",
+        "calculadora de feiticos",
+        "mata",
+        "que hechizo mata",
+        "hechizos",
+        "sobrevive",
+        "que feitico mata",
+        "feiticos",
+        "combo de hechizos",
+        "dos hechizos",
+        "hechizos juntos",
+        "combo de feiticos",
+        "dois feiticos",
+        "feiticos juntos"
+      ],
+      "workflow": "clash-royale-learn-and-practice",
+      "interaction": "website-results"
+    },
+    {
+      "title": "Card Stats",
+      "href": "/cards/stats",
+      "section": "Cards",
+      "description": "Every troop and building's stats in one table, sorted by any stat, with a ranking per stat.",
+      "keywords": [
+        "card stat rankings",
+        "card rankings",
+        "stat rankings",
+        "most hitpoints",
+        "highest damage",
+        "highest dps",
+        "damage per second",
+        "fastest hit speed",
+        "longest range",
+        "mass",
+        "heaviest",
+        "first hit",
+        "projectile speed",
+        "ranking de cartas",
+        "clasificacion de estadisticas",
+        "carta con mas vida",
+        "carta con mas daño",
+        "ranking de cartas por estatisticas",
+        "carta com mais vida",
+        "carta com mais dano"
       ],
       "workflow": "clash-royale-learn-and-practice",
       "interaction": "website-results"
     },
     {
       "title": "Compare Card Stats",
-      "href": "/cards/compare",
+      "href": "/cards/stats#compare",
       "section": "Cards",
       "description": "Compare 2 to 4 cards, Evolutions or Heroes side by side, with their card-screen stats.",
       "keywords": [
@@ -104,30 +286,33 @@
         "versus",
         "evolution vs card",
         "hero vs card",
-        "tower troops"
+        "tower troops",
+        "comparar cartas",
+        "carta contra carta",
+        "comparar estadisticas",
+        "comparar estatisticas"
       ],
       "workflow": "clash-royale-learn-and-practice",
       "interaction": "website-results"
     },
     {
-      "title": "Clan Activity",
+      "title": "Clans",
       "href": "/clan",
       "section": "Tools",
-      "description": "A public snapshot of War, members, and donations.",
+      "description": "Look up any clan's War activity, members and donations, or find a clan to join.",
       "keywords": [
-        "Review a clan's shared War activity snapshot"
+        "Review a clan's shared War activity snapshot or find a clan to join",
+        "clan activity",
+        "clan lookup",
+        "actividad del clan",
+        "miembros inactivos",
+        "donaciones",
+        "atividade do cla",
+        "membros inativos",
+        "doacoes"
       ],
       "workflow": "clash-royale-players-and-clans",
       "interaction": "website-results"
-    },
-    {
-      "title": "Clan Discovery",
-      "href": "/clan-discovery",
-      "section": "Community",
-      "description": "Find verified Clash Royale clans showcased by the community.",
-      "keywords": [],
-      "workflow": "clash-royale-community",
-      "interaction": "read-and-user-submit"
     },
     {
       "title": "Clan Activity Result",
@@ -139,12 +324,44 @@
       "interaction": "website-results"
     },
     {
+      "title": "Clan Discovery",
+      "href": "/clan#discover",
+      "section": "Community",
+      "description": "Find verified Clash Royale clans showcased by the community.",
+      "keywords": [
+        "find a clan",
+        "join a clan",
+        "clans to join",
+        "clan finder",
+        "open clans",
+        "recruiting clans",
+        "buscar clan",
+        "encontrar clan",
+        "clanes abiertos",
+        "unirse a un clan",
+        "procurar cla",
+        "encontrar cla",
+        "clas abertos",
+        "entrar em um cla"
+      ],
+      "workflow": "clash-royale-players-and-clans",
+      "interaction": "website-results"
+    },
+    {
       "title": "Collection Level Rewards",
       "href": "/collection-level-rewards",
       "section": "Tools",
-      "description": "Every Collection Level reward and your next one.",
+      "description": "Every Collection Level reward from Level 20 to 2,500. Your next one is in the Progression Calculator.",
       "keywords": [
-        "Collection Level rewards list and next milestone"
+        "Collection Level rewards list and next milestone",
+        "collection level",
+        "collection rewards",
+        "milestone rewards",
+        "reward list",
+        "recompensas de nivel de coleccion",
+        "recompensas de coleccion",
+        "recompensas de nivel de colecao",
+        "recompensas da colecao"
       ],
       "workflow": "clash-royale-progression",
       "interaction": "website-results"
@@ -154,7 +371,12 @@
       "href": "/community",
       "section": "Community",
       "description": "Browse rankings, voting tools, directories, and community features.",
-      "keywords": [],
+      "keywords": [
+        "comunidad",
+        "herramientas de la comunidad",
+        "comunidade",
+        "ferramentas da comunidade"
+      ],
       "workflow": "clash-royale-community",
       "interaction": "page-reading"
     },
@@ -164,7 +386,20 @@
       "section": "Community",
       "description": "Read nerfs, buffs, and reworks.",
       "keywords": [
-        "Read the latest Clash Royale balance changes"
+        "Read the latest Clash Royale balance changes",
+        "battle changes",
+        "what changes in battle",
+        "hits needed",
+        "cambios de balance",
+        "balance",
+        "nerfeos",
+        "mejoras de cartas",
+        "cartas nerfeadas",
+        "mudancas de balanceamento",
+        "balanceamento",
+        "nerfs",
+        "buffs",
+        "cartas nerfadas"
       ],
       "workflow": "clash-royale-community",
       "interaction": "read-and-user-submit"
@@ -184,7 +419,11 @@
       "section": "Community",
       "description": "Propose your own buffs and nerfs.",
       "keywords": [
-        "Propose your own Clash Royale buffs and nerfs"
+        "Propose your own Clash Royale buffs and nerfs",
+        "planificador de balance",
+        "mis cambios de balance",
+        "planejador de balanceamento",
+        "minhas mudancas de balanceamento"
       ],
       "workflow": "clash-royale-community",
       "interaction": "personal-editor"
@@ -195,7 +434,9 @@
       "section": "Community",
       "description": "Read balance ideas players published.",
       "keywords": [
-        "Read Clash Royale balance proposals players published"
+        "Read Clash Royale balance proposals players published",
+        "propuestas de balance",
+        "propostas de balanceamento"
       ],
       "workflow": "clash-royale-community",
       "interaction": "website-results"
@@ -206,7 +447,11 @@
       "section": "Community",
       "description": "Pick winners and crown a champion.",
       "keywords": [
-        "Create a Clash Royale card tournament bracket"
+        "Create a Clash Royale card tournament bracket",
+        "torneo de cartas",
+        "eliminatoria de cartas",
+        "torneio de cartas",
+        "chaveamento de cartas"
       ],
       "workflow": "clash-royale-community",
       "interaction": "personal-editor"
@@ -217,7 +462,10 @@
       "section": "Community",
       "description": "See which cards players voted most toxic this week.",
       "keywords": [
-        "Weekly Clash Royale card toxicity results"
+        "Weekly Clash Royale card toxicity results",
+        "cartas mas odiadas",
+        "cartas toxicas",
+        "cartas mais odiadas"
       ],
       "workflow": "clash-royale-community",
       "interaction": "read-and-user-submit"
@@ -228,7 +476,11 @@
       "section": "Community",
       "description": "Rank cards your way, then share the list.",
       "keywords": [
-        "Build a Clash Royale card tier list"
+        "Build a Clash Royale card tier list",
+        "lista de niveles",
+        "clasificar cartas",
+        "lista de tiers",
+        "classificar cartas"
       ],
       "workflow": "clash-royale-community",
       "interaction": "personal-editor"
@@ -238,7 +490,9 @@
       "href": "/cookies",
       "section": "Pages",
       "description": "Read how RoyaleTools uses cookies and browser storage.",
-      "keywords": [],
+      "keywords": [
+        "politica de cookies"
+      ],
       "workflow": "clash-royale-learn-and-practice",
       "interaction": "page-reading"
     },
@@ -247,7 +501,12 @@
       "href": "/creator-codes",
       "section": "Directories",
       "description": "Find codes that support Clash Royale creators.",
-      "keywords": [],
+      "keywords": [
+        "codigos de creador",
+        "codigo de creador",
+        "codigos de criador",
+        "codigo de criador"
+      ],
       "workflow": "clash-royale-creators",
       "interaction": "website-results"
     },
@@ -258,7 +517,24 @@
       "description": "Browse Clash Royale creators, Creator Codes, and pro players.",
       "keywords": [
         "creator profiles",
-        "pro players"
+        "pro players",
+        "creadores",
+        "jugadores profesionales",
+        "criadores",
+        "jogadores profissionais"
+      ],
+      "workflow": "clash-royale-creators",
+      "interaction": "website-results"
+    },
+    {
+      "title": "Pro Player Profiles",
+      "href": "/creators?show=pros",
+      "section": "Directories",
+      "description": "Browse public profiles for competitive Clash Royale players.",
+      "keywords": [
+        "jugadores profesionales",
+        "pros",
+        "jogadores profissionais"
       ],
       "workflow": "clash-royale-creators",
       "interaction": "website-results"
@@ -269,7 +545,15 @@
       "section": "Tools",
       "description": "Build 3 or 4 Duel Decks that fit your league's level cap.",
       "keywords": [
-        "Build Crown Series Duel Decks for your league's level cap"
+        "Build Crown Series Duel Decks for your league's level cap",
+        "deck sets",
+        "deck set",
+        "no repeated cards",
+        "duel decks",
+        "mazos de la serie de coronas",
+        "serie de coronas",
+        "decks da serie de coroas",
+        "serie de coroas"
       ],
       "workflow": "clash-royale-decks",
       "interaction": "website-results"
@@ -280,19 +564,82 @@
       "section": "Tools",
       "description": "A daily plan for decks, upgrades, and War moves.",
       "keywords": [
-        "Get today's plan with Daily Plan, recommended daily tool"
+        "Get today's plan with Daily Plan, recommended daily tool",
+        "plan diario",
+        "que hacer hoy",
+        "plano diario",
+        "o que fazer hoje"
       ],
       "workflow": "clash-royale-players-and-clans",
       "interaction": "website-results"
     },
     {
-      "title": "Deck Finder by Cards",
+      "title": "Deck Finder",
       "href": "/deck-finder",
       "section": "Tools",
-      "description": "Find observed Top 200 Ranked decks that fit your cards.",
+      "description": "Find Top 200 decks by your cards or your card levels.",
       "keywords": [
-        "Find observed decks containing selected cards"
+        "Deck Finder, find Top 200 decks by your cards or your card levels",
+        "buscador de mazos",
+        "buscar mazos",
+        "mazos con",
+        "mazos",
+        "barajas",
+        "buscador de decks",
+        "buscar decks",
+        "decks com",
+        "baralhos"
       ],
+      "workflow": "clash-royale-decks",
+      "interaction": "website-results"
+    },
+    {
+      "title": "Top Deck Finder",
+      "href": "/deck-finder?edit=",
+      "section": "Tools",
+      "description": "Add your Player Tag in the Deck Finder to rank top decks for your card levels.",
+      "keywords": [
+        "top decks",
+        "decks for my cards",
+        "decks for my levels",
+        "best decks for me",
+        "player tag",
+        "card levels",
+        "mejores mazos",
+        "mazos para mis cartas",
+        "mazos segun mi nivel",
+        "melhores decks",
+        "decks para minhas cartas",
+        "decks pelo meu nivel"
+      ],
+      "workflow": "clash-royale-decks",
+      "interaction": "website-results"
+    },
+    {
+      "title": "Random Deck",
+      "href": "/deck-finder?surprise=1",
+      "section": "Tools",
+      "description": "Deal a Top 200 deck that fits your Deck Finder picks, or eight random cards.",
+      "keywords": [
+        "random deck",
+        "random deck generator",
+        "surprise me",
+        "deal a deck",
+        "random cards",
+        "fully random",
+        "mazo aleatorio",
+        "mazo al azar",
+        "deck aleatorio"
+      ],
+      "workflow": "clash-royale-decks",
+      "interaction": "website-results"
+    },
+    {
+      "title": "Player Top Deck Finder",
+      "href": "/deck-finder?tag={tag}",
+      "section": "Dynamic page",
+      "description": "Use real user input or a link discovered on the current website.",
+      "keywords": [],
       "workflow": "clash-royale-decks",
       "interaction": "website-results"
     },
@@ -302,7 +649,30 @@
       "section": "Tools",
       "description": "Compare recent observed Top 200 alternatives for your deck.",
       "keywords": [
-        "Improve a deck with observed top-player alternatives"
+        "Improve a deck with observed top-player alternatives",
+        "mejorar mazo",
+        "mejorar mi mazo",
+        "arreglar mazo",
+        "cambiar carta",
+        "melhorar deck",
+        "melhorar meu deck",
+        "trocar carta"
+      ],
+      "workflow": "clash-royale-decks",
+      "interaction": "website-results"
+    },
+    {
+      "title": "Deck Matchups",
+      "href": "/deck-matchups",
+      "section": "Tools",
+      "description": "See Top 200 Ranked win rates by opposing deck and win condition.",
+      "keywords": [
+        "Check observed win rates against other decks and win conditions",
+        "match ups",
+        "deck counters",
+        "win rate",
+        "winrate",
+        "deck vs deck"
       ],
       "workflow": "clash-royale-decks",
       "interaction": "website-results"
@@ -317,13 +687,34 @@
       "interaction": "page-reading"
     },
     {
+      "title": "Everything on RoyaleTools",
+      "href": "/everything",
+      "section": "Pages",
+      "description": "Every tool, game and puzzle in one place, grouped by what you want to do.",
+      "keywords": [
+        "all",
+        "everything",
+        "sitemap",
+        "all tools",
+        "all pages",
+        "menu",
+        "directory"
+      ],
+      "workflow": "royaletools-navigator",
+      "interaction": "page-reading"
+    },
+    {
       "title": "Frequently Asked Questions",
       "href": "/faq",
       "section": "Pages",
       "description": "Get answers about RoyaleTools data, tools, and privacy.",
       "keywords": [
         "faq",
-        "help"
+        "help",
+        "preguntas frecuentes",
+        "ayuda",
+        "perguntas frequentes",
+        "ajuda"
       ],
       "workflow": "clash-royale-learn-and-practice",
       "interaction": "page-reading"
@@ -333,7 +724,33 @@
       "href": "/leaderboards",
       "section": "Leaderboards",
       "description": "Follow live and archived Clash Royale leaderboards.",
-      "keywords": [],
+      "keywords": [
+        "clasificacion",
+        "tabla de clasificacion",
+        "mejores jugadores",
+        "ranking",
+        "classificacao",
+        "melhores jogadores",
+        "placar"
+      ],
+      "workflow": "clash-royale-competitive-data",
+      "interaction": "website-results"
+    },
+    {
+      "title": "Clan Wars Leaderboard",
+      "href": "/leaderboards?view=clan-wars",
+      "section": "Leaderboards",
+      "description": "See the top clans by war trophies, worldwide and in each country.",
+      "keywords": [
+        "top clans",
+        "clan leaderboard",
+        "clan war trophies",
+        "best clans",
+        "mejores clanes",
+        "ranking de guerra de clanes",
+        "melhores clas",
+        "ranking de guerra de clas"
+      ],
       "workflow": "clash-royale-competitive-data",
       "interaction": "website-results"
     },
@@ -342,7 +759,11 @@
       "href": "/leaderboards?view=countries",
       "section": "Leaderboards",
       "description": "Browse the number-one Ranked player in each supported country.",
-      "keywords": [],
+      "keywords": [
+        "mejores por pais",
+        "ranking por pais",
+        "melhores por pais"
+      ],
       "workflow": "clash-royale-competitive-data",
       "interaction": "website-results"
     },
@@ -362,7 +783,17 @@
       "href": "/meta-decks",
       "section": "Community",
       "description": "Browse decks observed in the current Ranked meta.",
-      "keywords": [],
+      "keywords": [
+        "meta",
+        "mazos meta",
+        "mazos mas usados",
+        "mazos populares",
+        "mejores mazos de la semana",
+        "decks meta",
+        "decks mais usados",
+        "decks populares",
+        "melhores decks da semana"
+      ],
       "workflow": "clash-royale-competitive-data",
       "interaction": "website-results"
     },
@@ -371,7 +802,12 @@
       "href": "/meta-decks?view=map",
       "section": "Community",
       "description": "See one representative observed deck per current meta archetype.",
-      "keywords": [],
+      "keywords": [
+        "meta actual",
+        "mapa del meta",
+        "meta atual",
+        "mapa do meta"
+      ],
       "workflow": "clash-royale-competitive-data",
       "interaction": "website-results"
     },
@@ -388,8 +824,27 @@
       "title": "All Minigames",
       "href": "/minigames",
       "section": "Minigames",
-      "description": "Play Clash Royale card guessing and memory games.",
-      "keywords": [],
+      "description": "Play card guessing and memory minigames, and puzzles for elixir, cycles, reaction speed and spell damage.",
+      "keywords": [
+        "games",
+        "minigames",
+        "puzzles",
+        "all minigames",
+        "all puzzles",
+        "practice",
+        "drills",
+        "minijuegos",
+        "juegos",
+        "adivina la carta",
+        "minijogos",
+        "jogos",
+        "adivinhe a carta",
+        "rompecabezas",
+        "acertijos",
+        "contar elixir",
+        "quebra-cabecas",
+        "desafios"
+      ],
       "workflow": "clash-royale-learn-and-practice",
       "interaction": "page-reading"
     },
@@ -413,6 +868,30 @@
       "keywords": [
         "minigame",
         "Which card appears more often?"
+      ],
+      "workflow": "clash-royale-learn-and-practice",
+      "interaction": "user-play"
+    },
+    {
+      "title": "Card Detective",
+      "href": "/minigames/card-detective",
+      "section": "Minigames",
+      "description": "Guess the hidden troop. Every guess shows how its stats compare.",
+      "keywords": [
+        "minigame",
+        "Find the hidden troop from five level 11 stats: Elixir, Rarity, Targets, Speed and Hitpoints."
+      ],
+      "workflow": "clash-royale-learn-and-practice",
+      "interaction": "user-play"
+    },
+    {
+      "title": "Card Grid",
+      "href": "/minigames/card-grid",
+      "section": "Minigames",
+      "description": "Fill a 3x3 board. Each square takes one card that fits both of its rules.",
+      "keywords": [
+        "minigame",
+        "Fill nine squares from what the card screen says: rarity, type, elixir cost, Speed, targets, EVO and Hero."
       ],
       "workflow": "clash-royale-learn-and-practice",
       "interaction": "user-play"
@@ -601,15 +1080,6 @@
       "interaction": "website-results"
     },
     {
-      "title": "Player Top Deck Finder",
-      "href": "/player/{tag}/top-decks",
-      "section": "Dynamic page",
-      "description": "Use real user input or a link discovered on the current website.",
-      "keywords": [],
-      "workflow": "clash-royale-decks",
-      "interaction": "website-results"
-    },
-    {
       "title": "Player War Deck Builder",
       "href": "/player/{tag}/war-decks",
       "section": "Dynamic page",
@@ -623,7 +1093,12 @@
       "href": "/privacy",
       "section": "Pages",
       "description": "Read how RoyaleTools handles data and analytics.",
-      "keywords": [],
+      "keywords": [
+        "privacidad",
+        "politica de privacidad",
+        "privacidade",
+        "politica de privacidade"
+      ],
       "workflow": "clash-royale-learn-and-practice",
       "interaction": "page-reading"
     },
@@ -631,30 +1106,32 @@
       "title": "Progression Calculator",
       "href": "/progression",
       "section": "Tools",
-      "description": "Track gold, Gems, missing cards, Evolutions, and Heroes.",
+      "description": "Track gold, Gems, missing cards, Evolutions, Heroes, and Collection Level rewards.",
       "keywords": [
-        "Progression Calculator for upgrade resources"
+        "Progression Calculator for upgrade resources and Collection Level rewards",
+        "collection tier",
+        "collection tiers",
+        "royal tier",
+        "max tier",
+        "full collection progress",
+        "rewards tab",
+        "next reward",
+        "collection level rewards",
+        "progreso",
+        "calculadora de progreso",
+        "cuanto oro necesito",
+        "coste de mejora",
+        "subir cartas",
+        "nivel de coleccion",
+        "progresso",
+        "calculadora de progresso",
+        "quanto ouro preciso",
+        "custo de melhoria",
+        "evoluir cartas",
+        "nivel de colecao"
       ],
       "workflow": "clash-royale-progression",
       "interaction": "website-results"
-    },
-    {
-      "title": "Pro Player Profiles",
-      "href": "/pros",
-      "section": "Directories",
-      "description": "Browse public profiles for competitive Clash Royale players.",
-      "keywords": [],
-      "workflow": "clash-royale-creators",
-      "interaction": "website-results"
-    },
-    {
-      "title": "All Puzzles",
-      "href": "/puzzles",
-      "section": "Puzzles",
-      "description": "Practice elixir, cycle tracking, reaction speed, and spell damage.",
-      "keywords": [],
-      "workflow": "clash-royale-learn-and-practice",
-      "interaction": "page-reading"
     },
     {
       "title": "Cycle Tracker",
@@ -664,6 +1141,18 @@
       "keywords": [
         "puzzle",
         "Track one legal eight-card deck, reconstruct the opponent's current hand, and identify Evo readiness."
+      ],
+      "workflow": "clash-royale-learn-and-practice",
+      "interaction": "user-play"
+    },
+    {
+      "title": "Elixir Clock",
+      "href": "/puzzles/elixir-clock",
+      "section": "Puzzles",
+      "description": "The elixir bar goes dark. Tap the moment it reaches 10.",
+      "keywords": [
+        "puzzle",
+        "Keep the elixir count in your head at the game's pace: 2.8 seconds per elixir, and half that in double elixir."
       ],
       "workflow": "clash-royale-learn-and-practice",
       "interaction": "user-play"
@@ -717,6 +1206,18 @@
       "interaction": "user-play"
     },
     {
+      "title": "Pixel Spells",
+      "href": "/puzzles/pixel-spells",
+      "section": "Puzzles",
+      "description": "Throw 22 pixel art spells at a level 11 Princess Tower and bring it down.",
+      "keywords": [
+        "puzzle",
+        "Cast level 11 spells, drawn as pixel art, at a Princess Tower and see what each one really does to it."
+      ],
+      "workflow": "clash-royale-learn-and-practice",
+      "interaction": "user-play"
+    },
+    {
       "title": "Spell Check",
       "href": "/puzzles/spell-check",
       "section": "Puzzles",
@@ -729,11 +1230,25 @@
       "interaction": "user-play"
     },
     {
-      "title": "Saved Decks",
-      "href": "/saved-decks",
+      "title": "Saved",
+      "href": "/saved",
       "section": "Tools",
-      "description": "Open decks saved in this browser.",
-      "keywords": [],
+      "description": "Your Saved Tags and decks, kept in this browser.",
+      "keywords": [
+        "saved decks",
+        "saved tags",
+        "my decks",
+        "my tags",
+        "player tag",
+        "clan tag",
+        "bookmarks",
+        "mazos guardados",
+        "mis mazos",
+        "etiquetas guardadas",
+        "decks salvos",
+        "meus decks",
+        "tags salvas"
+      ],
       "workflow": "clash-royale-progression",
       "interaction": "browser-local"
     },
@@ -742,7 +1257,12 @@
       "href": "/terms",
       "section": "Pages",
       "description": "Read the terms for using RoyaleTools.",
-      "keywords": [],
+      "keywords": [
+        "terminos",
+        "terminos de servicio",
+        "termos",
+        "termos de servico"
+      ],
       "workflow": "clash-royale-learn-and-practice",
       "interaction": "page-reading"
     },
@@ -751,19 +1271,38 @@
       "href": "/tools",
       "section": "Tools",
       "description": "Browse every public RoyaleTools tool in one place.",
-      "keywords": [],
+      "keywords": [
+        "herramientas",
+        "todas las herramientas",
+        "ferramentas",
+        "todas as ferramentas"
+      ],
       "workflow": "royaletools-navigator",
       "interaction": "page-reading"
     },
     {
-      "title": "Top Deck Finder",
-      "href": "/top-decks",
-      "section": "Tools",
-      "description": "Use a Player Tag to find decks for your card levels.",
+      "title": "Tower Skins",
+      "href": "/tower-skins",
+      "section": "Community",
+      "description": "See every Tower Skin up close: the red side and the blue side of both towers, with zoom.",
       "keywords": [
-        "Deck ideas Top Deck Finder"
+        "tower skin",
+        "tower skins viewer",
+        "skins",
+        "king tower",
+        "princess tower",
+        "red side",
+        "blue side",
+        "cosmetics",
+        "aspectos de torre",
+        "aspecto de torre",
+        "skins de torre",
+        "torre del rey",
+        "visuais de torre",
+        "visual de torre",
+        "torre do rei"
       ],
-      "workflow": "clash-royale-decks",
+      "workflow": "clash-royale-progression",
       "interaction": "website-results"
     },
     {
@@ -772,10 +1311,87 @@
       "section": "Tools",
       "description": "Build four War decks with no repeats and readiness scores.",
       "keywords": [
-        "Build War Decks with no repeated cards"
+        "Build War Decks with no repeated cards",
+        "deck sets",
+        "deck set",
+        "no repeated cards",
+        "clan wars",
+        "mazos de guerra",
+        "guerra de clanes",
+        "cuatro mazos",
+        "decks de guerra",
+        "guerra de clas",
+        "quatro decks"
       ],
       "workflow": "clash-royale-decks",
       "interaction": "website-results"
+    },
+    {
+      "title": "Wish List",
+      "href": "/wish-list",
+      "section": "Community",
+      "description": "List the banners, emotes and skins you want.",
+      "keywords": [
+        "Make a wish list of banner frames, decorations, badges, emotes, and Tower Skins",
+        "wishlist",
+        "cosmetics wish list",
+        "cosmetics",
+        "banners",
+        "banner frames",
+        "banner decorations",
+        "badges",
+        "emotes",
+        "tower skins",
+        "lista de deseos",
+        "cosmeticos",
+        "gestos",
+        "aspectos de torre",
+        "lista de desejos",
+        "emotes",
+        "visuais de torre"
+      ],
+      "workflow": "clash-royale-progression",
+      "interaction": "website-results"
+    },
+    {
+      "title": "2026 Wrapped",
+      "href": "/wrapped",
+      "section": "Community",
+      "description": "Your Clash Royale year as a story to share, from a Player Tag.",
+      "keywords": [
+        "wrapped",
+        "clash royale wrapped",
+        "2026",
+        "year in review",
+        "recap",
+        "my year",
+        "story",
+        "rewind",
+        "mi año",
+        "resumen del año",
+        "meu ano",
+        "resumo do ano",
+        "retrospectiva"
+      ],
+      "workflow": "clash-royale-players-and-clans",
+      "interaction": "website-results"
+    },
+    {
+      "title": "Creator Studio",
+      "href": "https://creators.royaletools.com/",
+      "section": "Community",
+      "description": "Make your creator banner and code QR.",
+      "keywords": [
+        "creator banner",
+        "banner maker",
+        "qr code",
+        "store qr",
+        "trusted creator",
+        "verified creator",
+        "super creator"
+      ],
+      "workflow": "clash-royale-creators",
+      "interaction": "cross-site-handoff"
     }
   ]
 }

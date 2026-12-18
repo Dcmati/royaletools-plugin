@@ -25,7 +25,7 @@ Blank means unknown. Turning `Your resources` off keeps saved balances but exclu
 
 ## Saved decks and tags
 
-Open `/saved-decks` only in an available browser that can access the user's saved collection. A different browser, such as a fresh or cloud agent browser, cannot read decks saved in the user's own browser. If it is empty, explain that browser scope rather than claiming the user has no saved decks. Request a deck link or provide a handoff to their browser when needed.
+Open `/saved` only in an available browser that can access the user's saved collection. A different browser, such as a fresh or cloud agent browser, cannot read decks saved in the user's own browser. If it is empty, explain that browser scope rather than claiming the user has no saved decks. Request a deck link or provide a handoff to their browser when needed.
 
 Saved decks can sit in folders and be searched by deck name, card name or card nickname. `Your saved sets` holds War and Crown Series deck sets saved from those builders. Folders, Select and Add decks only organize what is already saved in that browser.
 

@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.1.9
+
+The skills and route catalog now match RoyaleTools after its December 2026 tool merges. Publish after the website deploy that ships these pages.
+
+- One Deck Finder at `/deck-finder`: a Player Tag result is now `/deck-finder?tag={tag}` (it was Top Deck Finder at `/top-decks`), where picked cards, Without cards and the Most played order narrow the same shortlist.
+- Card stats live at `/cards/stats`, with the side-by-side comparison at `/cards/stats?cards={card},{card}` (it was `/cards/compare`).
+- The clan finder is `/clan?view=discover` (it was `/clan-discovery`), Saved is `/saved` (it was `/saved-decks`), and the Pros directory is `/creators?show=pros`.
+- New in the route catalog: Deck Matchups, Tower Skins, Banner Showcase, Everything, 2026 Wrapped, Card Detective, Card Grid, Elixir Clock, Pixel Spells, Does It Kill and the Creator Studio link (another RoyaleTools site, shared as a link).
+- The wording kept from 0.1.6 to 0.1.8 stays: card pages describe the card screen's level 11 stats, community pages are described by what they show, and Sound Bite, Sound Mimic and `/ai-plugins` stay out.
+- The route catalog lists 87 destinations, up from 71.
+
 ## 0.1.8
 
 The plugin no longer contains an image. The Claude plugin directory refused 0.1.5, 0.1.6 and 0.1.7 with "Text changed in a plugin with images": its automated review can't check text changes in a plugin that has images or fonts. The skills and route catalog are the same as 0.1.7.
